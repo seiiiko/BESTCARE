@@ -1,0 +1,82 @@
+[
+  {
+    "id": "CG09321",
+    "name": "Andhika Wiryawan",
+    "level": "D",
+    "gender": "Male",
+    "category": ["Elderly", "Recovery"],
+    "specialization": ["Stroke", "Diabetes"],
+    "description": "Over 3 years of experience in caring for seniors with a history of stroke and managing diabetes care.",
+    "imageUrl": "assets/img/dika.jpg"
+  },
+  {
+    "id": "CG04875",
+    "name": "Nadia Siskawati",
+    "level": "C",
+    "gender": "Female",
+    "category": ["Children", "Disabled"],
+    "specialization": ["Autism", "ADHD"],
+    "description": "Certified in supporting children with special needs; patient and trained in managing tantrums.",
+    "imageUrl": "assets/img/nadia.jpg"
+  },
+  {
+    "id": "CG11234",
+    "name": "Evangelina Putri Kusuma",
+    "level": "B",
+    "gender": "Female",
+    "category": ["Elderly", "Disabled"],
+    "specialization": ["Dementia", "Alzheimer"],
+    "description": "Specialist in dementia and Alzheimer's care. Skilled in creating a safe and calming environment for patients.",
+    "imageUrl": "assets/img/evangelina.jpg"
+  },
+  {
+    "id": "CG08812",
+    "name": "Alexander Mahadita",
+    "level": "D",
+    "gender": "Male",
+    "category": ["Recovery"],
+    "specialization": ["Post-surgery", "Physiotherapy"],
+    "description": "Senior caregiver with expertise in palliative care and supporting patients with chronic heart conditions.",
+    "imageUrl": "assets/img/alex.jpg"
+  },
+  {
+    "id": "CG15678",
+    "name": "Astu Risqadari",
+    "level": "A",
+    "gender": "Female",
+    "category": ["Elderly", "Recovery", "Disabled"],
+    "specialization": ["Heart Disease", "Palliative"],
+    "description": "Skilled in assisting with post-operative recovery and guiding basic physiotherapy exercises as directed by a physician.",
+    "imageUrl": "assets/img/astu.jpg"
+  },
+  {
+    "id": "CG07654",
+    "name": "Fransiska Nur-Aila",
+    "level": "A",
+    "gender": "Female",
+    "category": ["Disabled", "Recovery"],
+    "specialization": ["Mobility Support", "Stroke"],
+    "description": "Physically capable and trained in providing mobility support, including safely transferring patients from bed to wheelchair.",
+    "imageUrl": "assets/img/francisca.jpg"
+  },
+  {
+    "id": "CG20001",
+    "name": "dr. Viana Ratu",
+    "level": "S",
+    "gender": "Female",
+    "category": ["Elderly", "Palliative"],
+    "specialization": ["Oncology Support", "Geriatric Neurology"],
+    "description": "Master Specialist with 12 years of experience in supportive oncology care and complex neurological disorders in seniors.",
+    "imageUrl": "assets/img/viana.jpg"
+  },
+  {
+    "id": "CG20002",
+    "name": "dr. Syifany Adiwirata",
+    "level": "S",
+    "gender": "Female",
+    "category": ["Recovery", "Disabled"],
+    "specialization": ["Advanced Cardiac Care", "Ventilator Management"],
+    "description": "Specialist in post-operative cardiac care and in-home ventilator management, supported by a formal medical education background.",
+    "imageUrl": "assets/img/assyifa.jpg"
+  }
+]
